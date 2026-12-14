@@ -59,3 +59,9 @@ Addition: 24.0
 Subtraction: 16.0
 Division: 5.0
 ```
+## Result
+```
+
+Thus, the Python program implementing multiple inheritance with Calculation1 (Summation), Calculation2 (Subtraction), and Derived (Division) to accept two numbers and display their addition, subtraction, and division results was written, executed, and verified successfully.
+
+```
